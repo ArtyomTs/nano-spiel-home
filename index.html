@@ -6090,6 +6090,10 @@ textarea.input { min-height: 90px; resize: vertical; }
                 <svg width="24" height="26" viewBox="0 0 40 44" aria-hidden="true"><defs><linearGradient id="gp-cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00c3ff"></stop><stop offset=".4" stop-color="#00e676"></stop><stop offset=".7" stop-color="#ffea00"></stop><stop offset="1" stop-color="#ff3d00"></stop></linearGradient></defs><path d="M3 3 L35 22 L3 41 Z" fill="url(#gp-cu)"></path></svg>
                 <span style="display:flex;flex-direction:column;line-height:1.15;text-align:left;"><span data-i18n="gp_small" style="font:500 10px/1.2 Roboto;letter-spacing:.12em;color:#c8bfe0;text-transform:uppercase;">Get it on</span><span style="font:700 18px/1.2 Montserrat;color:#fff;">Google Play</span></span>
               </a>
+              <a class="hv0 gp-badge" href="https://apps.apple.com/app/id6821999825" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;padding:10px 20px;border-radius:16px;background:#150c26;border:1px solid rgba(255,255,255,.16);">
+                <svg width="22" height="26" viewBox="0 0 384 470" aria-hidden="true"><path fill="#fff" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                <span style="display:flex;flex-direction:column;line-height:1.15;text-align:left;"><span data-i18n="as_small" style="font:500 10px/1.2 Roboto;letter-spacing:.12em;color:#c8bfe0;text-transform:uppercase;">Download on the</span><span style="font:700 18px/1.2 Montserrat;color:#fff;">App Store</span></span>
+              </a>
               <button class="hv1 np-manual" data-prod="cheerup" style="display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:16px;background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff;font:700 14px/1 Montserrat;cursor:pointer;">
                 <i class="ph ph-play-circle" style="font-size:20px;color:#FBBF24;"></i><span data-i18n="manual_watch">Watch the manual</span>
               </button>
@@ -6266,7 +6270,7 @@ textarea.input { min-height: 90px; resize: vertical; }
       <div>
         <div data-i18n="footer_apps" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6f6f7d;margin-bottom:16px;">Apps</div>
         <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:15px;">
-          <li><a href="https://play.google.com/store/apps/details?id=com.cheerup.cheer_up" target="_blank" rel="noopener" style="color:#c9c9d2;">CheerUP</a></li>
+          <li><a href="#cheerup" style="color:#c9c9d2;">CheerUP</a></li>
           <li><a href="https://play.google.com/store/apps/details?id=nanospiel.at.bayraktar" target="_blank" rel="noopener" style="color:#c9c9d2;">Bayraktar</a></li>
           <li><a href="/flamingo/" style="color:#c9c9d2;">Flamingo</a></li>
           <li><a href="#merge-knight" style="color:#c9c9d2;">Merge Knight</a></li>
@@ -6308,6 +6312,7 @@ class Component extends DCLogic {
         hero_cta: 'See the apps',
         hero_scroll: 'Scroll',
         gp_small: 'Get it on',
+        as_small: 'Download on the',
         manual_watch: 'Watch the manual',
         manual_head: 'How it works',
         manual_soon: 'The manual video is coming soon.',
@@ -6347,6 +6352,7 @@ class Component extends DCLogic {
         hero_cta: 'Zu den Apps',
         hero_scroll: 'Scrollen',
         gp_small: 'Jetzt bei',
+        as_small: 'Laden im',
         manual_watch: 'Anleitung ansehen',
         manual_head: "So funktioniert's",
         manual_soon: 'Das Anleitungsvideo folgt in Kürze.',
@@ -6386,6 +6392,7 @@ class Component extends DCLogic {
         hero_cta: 'До застосунків',
         hero_scroll: 'Гортайте',
         gp_small: 'Завантажити в',
+        as_small: 'Завантажити в',
         manual_watch: 'Дивитися інструкцію',
         manual_head: 'Як це працює',
         manual_soon: 'Відео-інструкція скоро з’явиться.',
