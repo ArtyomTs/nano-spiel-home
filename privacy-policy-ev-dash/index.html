@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy — EV Dash: HUD &amp; Race Log</title>
+<meta name="description" content="Privacy policy for EV Dash: HUD &amp; Race Log, the iOS and Android dashboard, HUD and engine sound app by nano-spiel.">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+:root {
+  --bg: #161826; --bg-2: #1d2033; --line: #2c3047;
+  --ink: #f2f3f8; --dim: #a3a8bd; --faint: #6f7590; --gold: #ffd76a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 17px/1.7 "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 760px; margin: 0 auto; padding-inline: 22px; }
+.nav {
+  border-bottom: 1px solid var(--line); background: var(--bg);
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9;
+}
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; gap: 16px; }
+.brand { font-weight: 800; font-size: 19px; color: var(--ink); letter-spacing: -.01em; }
+.brand span { color: #f0842a; }
+.nav a.back { font: 500 14px/1 "Poppins", sans-serif; color: var(--dim); }
+header { padding-block: 52px 10px; }
+.eyebrow {
+  font: 600 11px/1 "IBM Plex Mono", ui-monospace, monospace;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--faint);
+}
+h1 { font-weight: 800; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -.025em; margin: 14px 0 0; text-wrap: balance; }
+.updated { margin: 12px 0 0; color: var(--faint); font: 500 14px/1.5 "IBM Plex Mono", monospace; }
+main { padding-bottom: 60px; }
+h2 { font-weight: 700; font-size: 21px; line-height: 1.3; letter-spacing: -.01em; margin: 40px 0 10px; }
+p { color: var(--dim); }
+p strong, li strong { color: var(--ink); font-weight: 600; }
+ul { color: var(--dim); padding-left: 22px; }
+li { margin-bottom: 8px; }
+.card { background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; margin-top: 26px; }
+.card p { margin: 0; }
+.ru { margin-top: 52px; padding-top: 34px; border-top: 1px solid var(--line); }
+footer { border-top: 1px solid var(--line); padding-block: 26px 44px; color: var(--faint); font-size: 14.5px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">nano<span>spiel</span></a>
+    <a class="back" href="/">← nano-spiel</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">privacy policy</p>
+    <h1>EV Dash: HUD &amp; Race Log</h1>
+    <p class="updated">Last updated: 18 December 2026 · iOS and Android · package at.nanospiel.s3xydash</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <p><strong>Your car's data stays on your phone.</strong> The app reads your car over Bluetooth to show its
+        speed, gear and battery as a dashboard or a head-up display, plays an engine sound and times your
+        acceleration. It has no accounts, no sign-in, no analytics and no advertising. Two small things leave
+        the phone, both described below.</p>
+    </div>
+
+    <h2>What is stored on your device</h2>
+    <ul>
+      <li><strong>Your car's data</strong> — speed, gear, battery, range, outside temperature and the route set in the
+        car — read over Bluetooth and used only on the phone. It is never uploaded.</li>
+      <li><strong>Your car's VIN</strong>, to find the car over Bluetooth. It is never sent anywhere.</li>
+      <li><strong>The phone key</strong> the car knows this phone by, created in the phone's secure hardware (Android
+        Keystore, Apple Secure Enclave). Its private part cannot leave it.</li>
+      <li><strong>Acceleration runs, settings and a diagnostic log.</strong> The log leaves the phone only if you share
+        it yourself, and the VIN is removed from it first.</li>
+    </ul>
+    <p>Uninstalling the app deletes all of it. The phone key is removed in your car under Controls › Locks.</p>
+
+    <h2>Permissions</h2>
+    <p><strong>Bluetooth</strong>, to read the car. <strong>Location</strong>, for the phone's GPS speed when the car's isn't
+      available and to follow the turn hints; on Android, Bluetooth scanning needs it as well. The
+      <strong>camera</strong>, only if you choose to scan the VIN; the image is read on the phone and not stored.</p>
+
+    <h2>What leaves the phone</h2>
+    <ul>
+      <li><strong>The free trial check (Android).</strong> To give each car one free trial, the app sends a one-way hash
+        of the VIN — salted SHA-256, never the VIN itself — to our trial service on Google Cloud (Firebase,
+        EU). It keeps that hash, keyed once more with a secret, and the trial's start and end dates, nothing
+        else. On iPhone the trial is an App Store purchase and no such check is made.</li>
+      <li><strong>Turn hints</strong>, when switched on in Settings. To work out the route to the destination set in your
+        car, the app sends the phone's current position and that destination to a public routing service
+        (OSRM, router.project-osrm.org). Nothing that identifies you or your car goes with it.</li>
+      <li><strong>Purchases</strong> go through Google Play or the App Store, under their own privacy policies. We receive
+        no payment details; the app only learns whether the purchase was made.</li>
+    </ul>
+
+    <h2>What we don't do</h2>
+    <p>No tracking, no selling or sharing of data, no access to your Tesla account. The app only reads the car:
+      it never unlocks, starts or controls it.</p>
+
+    <h2>Children</h2>
+    <p>The app is meant for drivers and is not directed at children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy ever changes, the new version will be published on this page with a new date at the top.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests, including deleting a trial record (tell us the car's VIN, since we only keep its hash):
+      <a href="mailto:admin@nano-spiel.at">admin@nano-spiel.at</a>, nano-spiel, Vienna, Austria.</p>
+    <p>EV Dash is not affiliated with, endorsed or sponsored by Tesla, Inc.</p>
+
+    <section class="ru" lang="ru">
+      <p class="eyebrow">политика конфиденциальности</p>
+      <h2 style="margin-top:14px">Данные машины остаются на телефоне</h2>
+      <p>Приложение читает машину по Bluetooth: скорость, передачу, заряд, маршрут. Всё это, VIN и журнал
+        хранятся только на телефоне. Ключ телефона создаётся в защищённом чипе (Android Keystore, Secure Enclave),
+        его закрытая часть не может его покинуть. Нет учётных записей, аналитики и рекламы.</p>
+      <p>С телефона уходит: <strong>хеш VIN</strong> (солёный SHA-256, не сам VIN) — в наш сервис пробного периода на
+        Google Cloud (ЕС), только на Android; <strong>текущее положение и точка назначения</strong> — в публичный сервис
+        маршрутов OSRM, если включены подсказки поворотов; покупки — через Google Play или App Store.</p>
+      <p>Вопросы: <a href="mailto:admin@nano-spiel.at">admin@nano-spiel.at</a>.</p>
+    </section>
+  </main>
+</div>
+
+<footer class="wrap">
+  <p>nano-spiel — kleine Apps aus Wien · <a href="/">nano-spiel.at</a></p>
+</footer>
+
+</body>
+</html>
