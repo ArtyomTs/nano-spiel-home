@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="hgatmHhwFx0sZ8DjJ8hOFhq5f0yp5anywWM0la9W_7c" />
-<meta name="description" content="nano-spiel – unabhängiges App-Studio aus Wien (Einzelunternehmen Artem Tsaplin). Kleine mobile Apps: CheerUP, Bayraktar, Flamingo, Merge Knight, Family Cart.">
+<meta name="description" content="nano-spiel – unabhängiges App-Studio aus Wien (Einzelunternehmen Artem Tsaplin). Kleine mobile Apps: CheerUP, Bayraktar, Flamingo, Merge Knight, EV Dash, Family Cart.">
 <title>nano-spiel — kleine Apps aus Wien</title>
 <link rel="icon" type="image/png" href="assets/83c464d9.png">
 <link rel="apple-touch-icon" href="assets/27f86f0d.png">
@@ -6041,6 +6041,7 @@ textarea.input { min-height: 90px; resize: vertical; }
       <a href="#bayraktar" style="color:#c9c9d2;">Bayraktar</a>
       <a href="#flamingo" style="color:#c9c9d2;">Flamingo</a>
       <a href="#merge-knight" style="color:#c9c9d2;">Merge Knight</a>
+      <a href="#ev-dash" style="color:#c9c9d2;">EV Dash</a>
       <a href="#familycart" style="color:#c9c9d2;">Family Cart</a>
       <a href="mailto:admin@nano-spiel.at" data-i18n="nav_contact" style="color:#c9c9d2;">Contact</a>
       <div id="np-lang" style="display:inline-flex;border:1px solid rgba(233,233,237,.16);border-radius:8px;overflow:hidden;margin-left:6px;">
@@ -6211,6 +6212,36 @@ textarea.input { min-height: 90px; resize: vertical; }
     </div>
   </section>
 
+  <!-- ============ EV DASH ============ -->
+  <section id="ev-dash" class="prod" style="position:relative;height:100vh;scroll-margin-top:70px;scroll-snap-align:start;">
+    <div class="stage" style="position:sticky;top:0;height:100vh;overflow:hidden;background:#05080b;">
+      <div class="layer-bg" data-par="0.25" style="position:absolute;inset:-12% 0;background:linear-gradient(180deg,#0b1620 0%,#05080b 72%);"></div>
+      <div class="par-blob" data-par="0.4" style="position:absolute;top:-12%;left:-8%;width:52vw;max-width:640px;aspect-ratio:1;background:radial-gradient(circle,rgba(0,229,255,.16),transparent 62%);filter:blur(14px);"></div>
+      <div class="par-blob" data-par="0.6" style="position:absolute;bottom:-16%;right:-6%;width:44vw;max-width:520px;aspect-ratio:1;background:radial-gradient(circle,rgba(52,209,127,.12),transparent 62%);filter:blur(14px);"></div>
+      <div class="stage-content" style="position:relative;height:100%;display:flex;align-items:center;justify-content:center;padding:90px clamp(20px,6vw,90px) 40px;">
+        <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,80px);align-items:center;max-width:1180px;width:100%;">
+          <div>
+            <div style="display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid rgba(0,229,255,.4);color:#5eeaff;font:600 11px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;"><span data-i18n="ev_cat">Car dashboard · HUD</span></div>
+            <h2 style="font-family:Inter,sans-serif;font-weight:800;font-size:clamp(36px,5.2vw,70px);line-height:1.02;letter-spacing:-.03em;color:#f2f4f5;margin:0 0 14px;">EV Dash<br><span style="color:#00e5ff;">HUD &amp; Race Log</span></h2>
+            <p data-i18n="ev_tag" style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:clamp(15px,1.6vw,19px);color:#34d17f;margin:0 0 22px;">The speed, right in front of you.</p>
+            <p data-i18n="ev_desc" style="font-size:clamp(15px,1.5vw,17px);line-height:1.65;color:#9ba3ab;max-width:46ch;margin:0 0 30px;">A second dashboard for the Tesla Model 3 and Model Y: a big speedometer, gear, battery and turn hints, a head-up display mirrored onto the windshield, a V8 engine sound that follows your pedal, and a 0–100 km/h timer. It reads the car directly over Bluetooth, as a read-only key — no account, no cloud.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+              <span style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:12px;border:1px solid rgba(0,229,255,.45);color:#5eeaff;font:700 15px/1 Inter,sans-serif;"><i class="ph ph-google-play-logo" aria-hidden="true"></i><i class="ph ph-apple-logo" aria-hidden="true"></i><span data-i18n="ev_soon">Coming soon to Google Play and the App Store</span></span>
+              <a href="/privacy-policy-ev-dash/" data-i18n="footer_privacy" style="font:500 13px/1 'IBM Plex Mono',monospace;color:#9ba3ab;text-decoration:underline;text-underline-offset:3px;">Privacy</a>
+            </div>
+            <p data-i18n="ev_note" style="font-size:12.5px;line-height:1.5;color:#5f6870;margin:22px 0 0;max-width:52ch;">Not affiliated with, endorsed or sponsored by Tesla, Inc.</p>
+          </div>
+          <div class="par-hero" style="position:relative;display:flex;align-items:center;justify-content:center;">
+            <div style="position:relative;width:100%;max-width:600px;">
+              <img src="ev-dash/shots/hud.jpg" alt="" loading="lazy" style="position:absolute;width:52%;bottom:-22%;right:-6%;z-index:3;border:1px solid #1c2730;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.55);transform:rotate(4deg);">
+              <img src="ev-dash/shots/navy-rpm.jpg" alt="EV Dash: a blue speedometer at 112 km/h and a tachometer in seventh gear, with battery and arrival time" loading="lazy" style="position:relative;z-index:2;display:block;width:100%;border:1px solid #1c2730;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.6);animation:np-bob 5s ease-in-out infinite;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ FAMILY CART ============ -->
   <section id="familycart" class="prod" style="position:relative;height:100vh;scroll-margin-top:70px;scroll-snap-align:start;">
     <div class="stage" style="position:sticky;top:0;height:100vh;overflow:hidden;background:#f4f6fb;">
@@ -6274,6 +6305,7 @@ textarea.input { min-height: 90px; resize: vertical; }
           <li><a href="https://play.google.com/store/apps/details?id=nanospiel.at.bayraktar" target="_blank" rel="noopener" style="color:#c9c9d2;">Bayraktar</a></li>
           <li><a href="/flamingo/" style="color:#c9c9d2;">Flamingo</a></li>
           <li><a href="#merge-knight" style="color:#c9c9d2;">Merge Knight</a></li>
+          <li><a href="#ev-dash" style="color:#c9c9d2;">EV Dash</a></li>
           <li><a href="https://play.google.com/store/apps/details?id=com.familycart.family_cart" target="_blank" rel="noopener" style="color:#c9c9d2;">Family Cart</a></li>
         </ul>
       </div>
@@ -6332,6 +6364,11 @@ class Component extends DCLogic {
         mk_tag: 'Merge, then fight.',
         mk_desc: 'The village is ash and crows. Go down under the stone arch, merge blades, shields and spells on the table between descents, and carry home what belonged to the others — each one brings a villager back. No ads, no purchases, no network.',
         mk_soon: 'Coming soon to Google Play',
+        ev_cat: 'Car dashboard · HUD',
+        ev_tag: 'The speed, right in front of you.',
+        ev_desc: 'A second dashboard for the Tesla Model 3 and Model Y: a big speedometer, gear, battery and turn hints, a head-up display mirrored onto the windshield, a V8 engine sound that follows your pedal, and a 0–100 km/h timer. It reads the car directly over Bluetooth, as a read-only key — no account, no cloud.',
+        ev_soon: 'Coming soon to Google Play and the App Store',
+        ev_note: 'Not affiliated with, endorsed or sponsored by Tesla, Inc.',
         fc_cat: 'Family shopping',
         fc_tag: 'Shopping, together.',
         fc_desc: 'A shared shopping list for the whole family. Add what you need and everyone sees it update in real time — so nothing gets forgotten and nothing gets bought twice. Simple, fast, and calm.',
@@ -6372,6 +6409,11 @@ class Component extends DCLogic {
         mk_tag: 'Erst verschmelzen, dann kämpfen.',
         mk_desc: 'Das Dorf ist Asche und Krähen. Steig unter den Steinbogen hinab, verschmilz zwischen den Abstiegen Klingen, Schilde und Zauber auf dem Tisch und bring heim, was den anderen gehörte — jedes Stück holt einen Dorfbewohner zurück. Keine Werbung, keine Käufe, kein Netz.',
         mk_soon: 'Bald bei Google Play',
+        ev_cat: 'Auto-Display · HUD',
+        ev_tag: 'Das Tempo direkt vor Augen.',
+        ev_desc: 'Ein zweites Display für Tesla Model 3 und Model Y: großer Tacho, Gang, Akku und Abbiegehinweise, ein Head-up-Display, das sich in der Windschutzscheibe spiegelt, ein V8-Motorsound, der dem Pedal folgt, und eine 0–100-km/h-Zeitmessung. Liest das Auto direkt über Bluetooth, als reiner Leseschlüssel — kein Konto, keine Cloud.',
+        ev_soon: 'Bald bei Google Play und im App Store',
+        ev_note: 'Nicht mit Tesla, Inc. verbunden und nicht von Tesla unterstützt.',
         fc_cat: 'Familien-Einkauf',
         fc_tag: 'Einkaufen, gemeinsam.',
         fc_desc: 'Eine gemeinsame Einkaufsliste für die ganze Familie. Trage ein, was du brauchst — alle sehen die Änderung in Echtzeit. Nichts wird vergessen, nichts doppelt gekauft. Einfach, schnell und übersichtlich.',
@@ -6412,6 +6454,11 @@ class Component extends DCLogic {
         mk_tag: 'Спершу об’єднуй — потім бийся.',
         mk_desc: 'Село — попіл і ворони. Спустися під кам’яну арку, між спусками об’єднуй на столі клинки, щити й закляття і принось додому те, що належало іншим, — кожна річ повертає когось із селян. Без реклами, без покупок, без мережі.',
         mk_soon: 'Скоро в Google Play',
+        ev_cat: 'Автодисплей · HUD',
+        ev_tag: 'Швидкість — просто перед очима.',
+        ev_desc: 'Друга панель для Tesla Model 3 і Model Y: великий спідометр, передача, заряд і підказки поворотів, проєкція на лобове скло, звук двигуна V8, що йде за педаллю, і таймер 0–100 км/год. Читає авто напряму через Bluetooth як ключ лише для читання — без акаунта, без хмари.',
+        ev_soon: 'Скоро в Google Play і App Store',
+        ev_note: 'Не пов’язано з Tesla, Inc. і не схвалено нею.',
         fc_cat: 'Сімейні покупки',
         fc_tag: 'Покупки — разом.',
         fc_desc: 'Спільний список покупок для всієї родини. Додай потрібне — усі бачать оновлення в реальному часі. Нічого не забудеться й не купиться двічі. Просто, швидко, спокійно.',
