@@ -64,7 +64,7 @@ footer { border-top: 1px solid var(--line); padding-block: 26px 44px; color: var
   <header>
     <p class="eyebrow">privacy policy</p>
     <h1>EV Dash: HUD &amp; Race Log</h1>
-    <p class="updated">Last updated: 18 December 2026 · iOS and Android · package at.nanospiel.s3xydash</p>
+    <p class="updated">Last updated: 19 December 2026 · iOS and Android · package at.nanospiel.s3xydash</p>
   </header>
 
   <main>
@@ -99,8 +99,9 @@ footer { border-top: 1px solid var(--line); padding-block: 26px 44px; color: var
         EU). It keeps that hash, keyed once more with a secret, and the trial's start and end dates, nothing
         else. On iPhone the trial is an App Store purchase and no such check is made.</li>
       <li><strong>Turn hints</strong>, when switched on in Settings. To work out the route to the destination set in your
-        car, the app sends the phone's current position and that destination to a public routing service
-        (OSRM, router.project-osrm.org). Nothing that identifies you or your car goes with it.</li>
+        car, the app sends the phone's current position and that destination to our routing function on Google
+        Cloud (EU), which passes them on to LocationIQ (Unwired Labs, locationiq.com), whose EU servers find the
+        route. Neither keeps them for us, and nothing that identifies you or your car goes with them.</li>
       <li><strong>Purchases</strong> go through Google Play or the App Store, under their own privacy policies. We receive
         no payment details; the app only learns whether the purchase was made.</li>
     </ul>
@@ -127,8 +128,8 @@ footer { border-top: 1px solid var(--line); padding-block: 26px 44px; color: var
         хранятся только на телефоне. Ключ телефона создаётся в защищённом чипе (Android Keystore, Secure Enclave),
         его закрытая часть не может его покинуть. Нет учётных записей, аналитики и рекламы.</p>
       <p>С телефона уходит: <strong>хеш VIN</strong> (солёный SHA-256, не сам VIN) — в наш сервис пробного периода на
-        Google Cloud (ЕС), только на Android; <strong>текущее положение и точка назначения</strong> — в публичный сервис
-        маршрутов OSRM, если включены подсказки поворотов; покупки — через Google Play или App Store.</p>
+        Google Cloud (ЕС), только на Android; <strong>текущее положение и точка назначения</strong> — через нашу функцию на
+        Google Cloud (ЕС) в сервис маршрутов LocationIQ (серверы в ЕС), если включены подсказки поворотов; покупки — через Google Play или App Store.</p>
       <p>Вопросы: <a href="mailto:admin@nano-spiel.at">admin@nano-spiel.at</a>.</p>
     </section>
   </main>
